@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NieriSoft")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+94bc614c77765040fce88b0f666cc760677d69f8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+962a9af9cfe718014bed1b78f740bd782741d2ac")]
 [assembly: System.Reflection.AssemblyProductAttribute("NieriSoft")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NieriSoft")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
